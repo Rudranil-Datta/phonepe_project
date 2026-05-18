@@ -122,7 +122,7 @@ The Streamlit dashboard includes:
 ## Step 1 — Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/PhonePe/pulse
 ```
 
 ---
@@ -156,13 +156,13 @@ pip3 install -r requirements.txt
 Run:
 
 ```bash
-python start_project.py
+python main.py
 ```
 
 OR
 
 ```bash
-python3 start_project.py
+python3 main.py
 ```
 
 This command will:
