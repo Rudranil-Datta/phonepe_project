@@ -1,4 +1,5 @@
 import streamlit as st
+from pathlib import Path
 import sqlite3
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -53,7 +54,7 @@ st.set_page_config(
 # DATABASE CONNECTION
 # =========================================================
 
-DB_PATH = "../database/phonepe.db"
+DB_PATH = Path(__file__).resolve().parent.parent / "database" / "phonepe.db"
 conn = sqlite3.connect(DB_PATH)
 
 sns.set_style("whitegrid")
